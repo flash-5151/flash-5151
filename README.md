@@ -2,7 +2,9 @@
 
 # Chakri Bandi
 
-### Full-Stack Developer · Open-Source Contributor · CS Undergraduate
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=460&lines=Full-Stack+Developer;Open-Source+Contributor;" alt="Full-Stack Developer | Open-Source Contributor" />
+</p>
 
 Building scalable web applications, exploring backend engineering, and contributing to open-source software.
 
