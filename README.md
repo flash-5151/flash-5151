@@ -3,7 +3,7 @@
 # Chakri Bandi
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=460&lines=Full-Stack+Developer;Open-Source+Contributor;" alt="Full-Stack Developer | Open-Source Contributor" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=460&lines=Full-Stack+Developer;Open-Source+Contributor" alt="Full-Stack Developer | Open-Source Contributor" />
 </p>
 
 Building scalable web applications, exploring backend engineering, and contributing to open-source software.
@@ -29,6 +29,8 @@ Building scalable web applications, exploring backend engineering, and contribut
 - 💻 Full-stack developer building practical web applications with **React**, **Python**, and modern backend frameworks.
 - 🌱 Active open-source contributor at **[Sugar Labs — Music Blocks](https://github.com/sugarlabs/musicblocks)**, focusing on runtime bug fixes, edge-case hardening, and Jest regression suites.
 - ⚙️ Interested in backend architecture, Data Structures & Algorithms, and Machine Learning.
+- 🤝 Technical Club Coordinator organizing hands-on workshops and collaborative engineering sessions.
+
 ---
 
 ## Technical Skills
@@ -50,7 +52,7 @@ Building scalable web applications, exploring backend engineering, and contribut
 Emergency blood logistics platform connecting donors, hospitals, and blood banks to streamline blood availability and dispatch coordination.
 **Tech:** `Python` · `FastAPI` · `PostgreSQL` · `SQLAlchemy` · `React`
 
-### 2. Full-Stack E-Commerce Platform
+### 2. Full-Stack E-Commerce Platform · [Live Demo ↗](https://e-comerce-project-psi.vercel.app/)
 End-to-end shopping application supporting user authentication, catalog/product management, persistent cart state, and checkout workflows.
 **Tech:** `React.js` · `Django REST Framework` · `PostgreSQL` · `JavaScript`
 
@@ -58,7 +60,7 @@ End-to-end shopping application supporting user authentication, catalog/product 
 LLM-powered browser automation app that translates natural-language instructions into live browser interactions and structured content extraction.
 **Tech:** `React` · `FastAPI` · `PostgreSQL` · `AI / LLM Integration`
 
-### 4. Amazon Clone
+### 4. Amazon Clone · [Live Demo ↗](https://amazon-clone-gamma-ebon.vercel.app/)
 Responsive e-commerce web application implementing product browsing, authentication, and shopping cart state management.
 **Tech:** `React.js` · `JavaScript` · `HTML5` · `CSS3`
 
@@ -93,5 +95,5 @@ Open to open-source collaboration, internships, and software engineering opportu
 - **Email:** [bandichakri15@gmail.com](mailto:bandichakri15@gmail.com)
 
 <div align="center">
-  <sub><i><b>Building. Learning. Contributing.</b></i></sub>
+  <i><b>Building. Learning. Contributing.</b></i>
 </div>
