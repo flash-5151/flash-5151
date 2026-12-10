@@ -29,7 +29,6 @@ Building scalable web applications, exploring backend engineering, and contribut
 - 💻 Full-stack developer building practical web applications with **React**, **Python**, and modern backend frameworks.
 - 🌱 Active open-source contributor at **[Sugar Labs — Music Blocks](https://github.com/sugarlabs/musicblocks)**, focusing on runtime bug fixes, edge-case hardening, and Jest regression suites.
 - ⚙️ Interested in backend architecture, Data Structures & Algorithms, and Machine Learning.
-- 🤝 Technical Club Coordinator organizing hands-on workshops and collaborative engineering sessions.
 
 ---
 
